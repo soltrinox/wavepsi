@@ -1,0 +1,27 @@
+{
+  "file": "qualia_session_6d.npz",
+  "samples": 3000,
+  "sample_rate_hz": 10.0,
+  "duration_sec": 300.0,
+  "seed": 1337,
+  "shape_v6": [
+    3000,
+    6
+  ],
+  "shape_a": [
+    3000
+  ],
+  "columns": [
+    "x",
+    "y",
+    "z",
+    "q0",
+    "q1",
+    "q2",
+    "a"
+  ],
+  "amplitude_range": [
+    0.009999999776482582,
+    0.9900000095367432
+  ]
+}

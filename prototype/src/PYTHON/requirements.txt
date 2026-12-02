@@ -1,0 +1,9 @@
+numpy>=1.24.0
+msgpack>=1.0.0
+pyzmq>=25.0.0
+vispy>=0.14.0
+pyglet>=2.0.0
+glfw>=2.6.0
+
+# For tensor grid visualizer (ASCII terminal display)
+# Required: numpy, msgpack, pyzmq (listed above)

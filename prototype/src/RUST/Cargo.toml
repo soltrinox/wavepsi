@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+  "qualia_core",
+  "sensory_cortex",
+  "cognitive_labeler",
+  "collapse_logger",
+  "synthetic_sensory",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+rand = "0.9"
+serde = { version = "1", features = ["derive"] }
+rmp-serde = "1"
+serde_json = "1"
+zmq = "0.10"

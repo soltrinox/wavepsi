@@ -1,0 +1,139 @@
+{
+  "files": [
+    {
+      "path": "data/recorded/2026-09-26/both.jsonl",
+      "sha256": "9bd22e34dab64a8300062266f223fda1ea6d1c2f1dce172f2d84a24cc3190680",
+      "source": "ArtGenIntel/test-results/wavepsi-c17/demo-both.jsonl"
+    },
+    {
+      "path": "data/recorded/2026-09-26/rose-run1.jsonl",
+      "sha256": "d5f5db5fc92396cf2a3d4402fe3bcd3cc3d686ab86b81ccba211665e47e5355e",
+      "source": "ArtGenIntel/test-results/wavepsi-c17/demo-rose-run1.jsonl"
+    },
+    {
+      "path": "data/recorded/2026-09-26/rose-run2.jsonl",
+      "sha256": "6dbe8277f8bda16ae6bca44341d2032b1fa96a662d4cc0f1cc69ab4f719e9b38",
+      "source": "ArtGenIntel/test-results/wavepsi-c17/demo-rose-run2.jsonl"
+    },
+    {
+      "path": "data/recorded/2026-09-27/rose-run1.jsonl",
+      "sha256": "5fabf431fb73cf0ad9bd63ec8dec2133d2f995a324fd37bf1b64fefa01c9baf6",
+      "source": "ArtGenIntel/test-results/wavepsi-c17/demo-rose-bioalign-run1-20260927.jsonl"
+    },
+    {
+      "path": "data/recorded/2026-09-27/rose-run2.jsonl",
+      "sha256": "24ea97a0b96659b3fe3cd3ee9b854587b71e78ea23919432ab04577b407d49ab",
+      "source": "ArtGenIntel/test-results/wavepsi-c17/demo-rose-bioalign-run2-20260927.jsonl"
+    },
+    {
+      "path": "figures/C17-2-reference-study.py",
+      "source": "BOOK-PUBLISH/12-WAVEPSI/editions/expository-diagrams-2026-12-01/work/figures/C17-2-reference-study.py",
+      "source_sha256": "9c6d54e16c9d0669b4b9d61959ed76449243d64d050d457b6cfdef19d1b18041",
+      "adaptation": "Accepts explicit fixture and output directories, verifies capture bytes, computes the terminal gap from data, and updates the footer wording.",
+      "sha256": "7f845d4f828f9799c3c0f0a599701186f126f091af35119a5463305854449ca3"
+    },
+    {
+      "path": "figures/analyze-c17-captures.py",
+      "source": "C17 historical output analyzer Python payload, 2026-09-26",
+      "source_sha256": "ee0ba3d424594b35d6e1db9bd5f0a495fd67bd8bfa76c31a94d7a1558a1ab897",
+      "source_report_sha256": "fd060f9e3172d786797d214e9336816b0de8d3670999e6f49d172d4d6ed6f9c9",
+      "adaptation": "Standalone Python CLI using verified captures and a punctuation-normalized report banner.",
+      "sha256": "6f95edc65bd6fde70139816ace9e69a2e216684312f856b4f08a38a50ee85a10"
+    },
+    {
+      "path": "figures/requirements.txt",
+      "source": "WavePSI companion dependency pin for the reference-study figure CLI.",
+      "sha256": "8be425bda43e02a42885b61c6f4acd03fea278bffc9428ddd982930d9a58855b"
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/Cargo.lock",
+      "sha256": "e14c0fd34e77cefa073ba7b5474b79cbccdf6af0ab3002cbc3943b8646e1dd25",
+      "source": "ArtGenIntel/DEMO/rust-sim/Cargo.lock, SHA-256 shared by both C17 profiles"
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/Cargo.toml",
+      "sha256": "638d80e5abdcba82eec6cd0d6f3a4178b8eccdd0e0de130aa3fe983e70ea0644",
+      "source": "ArtGenIntel/DEMO/rust-sim/Cargo.toml, SHA-256 shared by both C17 profiles"
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/THEORY.md",
+      "sha256": "8bb1e01376c5e5ad235bd8c9fe581add06a5103b4870c571a60e706f29936ae6",
+      "source": "C17 historical snapshot of DEMO/rust-sim/THEORY.md",
+      "saved_at": "2025-10-10T12:38:50-07:00",
+      "source_sha256": "28adf1579cc2424c4171b769daaf7618fe63485ade3b21ea4e65e5f414b3c319",
+      "adaptation": "Em dashes replaced with hyphens in the imported theory guide."
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/src/main.rs",
+      "sha256": "d415d5ec99f48b724e121001de875cd2cccbb0be0cd45aa9cac0f4721837b234",
+      "source": "C17 historical snapshot of DEMO/rust-sim/src/main.rs",
+      "saved_at": "2025-10-10T13:02:58-07:00"
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/src/overwatch.rs",
+      "sha256": "59f6a7c0b10662c1676838f85a1b536ea2557d694e539d5973f2285844233f99",
+      "source": "C17 historical snapshot of DEMO/rust-sim/src/overwatch.rs",
+      "saved_at": "2025-10-10T12:44:30-07:00"
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/src/sim.rs",
+      "sha256": "537bda30f2e2437656e7b6ca569c6ba7583ae73b86ff06889745573c63143cc2",
+      "source": "C17 historical snapshot of DEMO/rust-sim/src/sim.rs",
+      "saved_at": "2025-10-10T13:27:25-07:00"
+    },
+    {
+      "path": "historical/2026-09-26/rust-sim/src/viz.rs",
+      "sha256": "04f11e5dedc97c135cd02c5fd5989ec5d74e161f817e9bf64375aa241ea2ec8d",
+      "source": "C17 historical snapshot of DEMO/rust-sim/src/viz.rs",
+      "saved_at": "2025-10-10T12:44:25-07:00"
+    },
+    {
+      "path": "historical/2026-09-26/scenario.data.001.json",
+      "sha256": "a63b426f4185d2b8210036b08f9d07648afea444660abf5a5235c8332aca13d4",
+      "source": "C17 historical snapshot of DEMO/scenario.data.001.json",
+      "saved_at": "2025-10-09T21:04:30-07:00"
+    },
+    {
+      "path": "rust-sim/Cargo.lock",
+      "sha256": "e14c0fd34e77cefa073ba7b5474b79cbccdf6af0ab3002cbc3943b8646e1dd25",
+      "source": "ArtGenIntel/DEMO/rust-sim/Cargo.lock"
+    },
+    {
+      "path": "rust-sim/Cargo.toml",
+      "sha256": "638d80e5abdcba82eec6cd0d6f3a4178b8eccdd0e0de130aa3fe983e70ea0644",
+      "source": "ArtGenIntel/DEMO/rust-sim/Cargo.toml"
+    },
+    {
+      "path": "rust-sim/THEORY.md",
+      "sha256": "ee4eda2db0e701cc7ef539b4f871f5b20b0d32fb3f1d6743a9646473c62eb10b",
+      "source": "ArtGenIntel/DEMO/rust-sim/THEORY.md",
+      "source_sha256": "491f3590d3e042ebdc4a77e748b7c97a7f67dec688621cc4d7546ce505f14b93",
+      "adaptation": "Em dashes replaced with hyphens in the imported theory guide."
+    },
+    {
+      "path": "rust-sim/src/main.rs",
+      "sha256": "3497bdfe4b97717cdd4830ee0d3bc7da91fe188622c4e341e697c9bd9e63f03b",
+      "source": "ArtGenIntel/DEMO/rust-sim/src/main.rs"
+    },
+    {
+      "path": "rust-sim/src/overwatch.rs",
+      "sha256": "81800d1370a4521d796b19362d53414f7353c289fb5a8c9940ab32df5cfe92ca",
+      "source": "ArtGenIntel/DEMO/rust-sim/src/overwatch.rs"
+    },
+    {
+      "path": "rust-sim/src/sim.rs",
+      "sha256": "081d105142147c9afe8995b103d9e700d7ae0086af620663cf140adb745c1321",
+      "source": "ArtGenIntel/DEMO/rust-sim/src/sim.rs"
+    },
+    {
+      "path": "rust-sim/src/viz.rs",
+      "sha256": "5b52ef2295304bbd81fc08e84a5f94d1153007954eea66318d1ecce640098b6a",
+      "source": "ArtGenIntel/DEMO/rust-sim/src/viz.rs"
+    },
+    {
+      "path": "scenario.data.001.json",
+      "sha256": "0daae5fa1a4f8d7215fd82dc3aef038ea0a86be39272e76352385e3cc8ec3d43",
+      "source": "ArtGenIntel/DEMO/scenario.data.001.json"
+    }
+  ]
+}

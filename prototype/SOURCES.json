@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "WavePsi",
+    "commit": "b451a016e51820a1f11ceb6fd9e46feb36a7750a",
+    "tree": "src/"
+  },
+  "files": [
+    {
+      "path": "src/BASH/tensor_watch.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/BASH/tensor_watch.sh",
+      "sha256": "d08e51cd4dcc7e5a801b0ec35d5a6aa562ff546983d5a3035872fc6b119bf14d",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/OLD.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/OLD.md",
+      "sha256": "c955126204267f620c4d5be65744a0299a79003361c45c0a55175cd8c179afb5",
+      "git_mode": "100644",
+      "source_sha256": "64ef135c35319aa4ec2dca4fa31d8c0a29ec1def27a9c5fa2613c31d0899b130",
+      "transformation": "Replaced em dash punctuation with ASCII hyphens in Markdown."
+    },
+    {
+      "path": "src/PHILOSOPHY_MIND.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PHILOSOPHY_MIND.md",
+      "sha256": "443ffdc4ae21a467cc302cd537c1355a1c31ad522b13b0db4b3c98550eb01cb5",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/PYTHON/dendrite_axon_viewer.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/dendrite_axon_viewer.py",
+      "sha256": "fb0a33a2966bf6cb4987dab4fdc5b6379cf04438107711058b4b84bfecc7a4af",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/generate_synthetic_session.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/generate_synthetic_session.py",
+      "sha256": "3a09295146aeca91b13d24ef087393301b5ca0379e5281298c0dc29e064b9d19",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/PYTHON/qualia_viewer.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/qualia_viewer.py",
+      "sha256": "6306a56bc475a377065711c68150c0ba646863f6db938506aef08c5d2830b7ed",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/PYTHON/requirements.txt",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/requirements.txt",
+      "sha256": "55aa8b0aa03fd796c9a8465ff6e0f6e3e9ccd5b20353345441a4f726917b82b6",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/PYTHON/sensory_tensor_viewer.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/sensory_tensor_viewer.py",
+      "sha256": "b2d533583f79410b9132872e36b7386e2747e888a1207caf819afff20d34b0ac",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/sensory_viewer.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/sensory_viewer.sh",
+      "sha256": "c4112accfbfcdd57a44679be64159cbbbf6177aa9add054ad230e9d0176e876c",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/synthetic_data/qualia_session_6d.meta.json",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/synthetic_data/qualia_session_6d.meta.json",
+      "sha256": "efaccaa89f3be183cd237a6498140f2e3a25748698be01b1ddf651f217414309",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/PYTHON/synthetic_data/qualia_session_6d.npz",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/synthetic_data/qualia_session_6d.npz",
+      "sha256": "83f1066e348b998f420b2acd515b30a4c89d6f5491d63aaff35def2f14f89176",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/PYTHON/tensor_grid_viewer.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/tensor_grid_viewer.sh",
+      "sha256": "b755c567235aef8f131a56b0712d398bda56f16ea2e004107844da58bf385456",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/tensor_grid_visualizer.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/tensor_grid_visualizer.py",
+      "sha256": "2089ebe2088b6d3afad3c43fcbcce8b21009982688d326458fc11e7394359be7",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/tensor_tail.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/tensor_tail.py",
+      "sha256": "ce40180d6845951df9a805b70da1b8283d7c73b2f3166f4ad86af59265eaa0c3",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/tensor_tail.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/tensor_tail.sh",
+      "sha256": "3ff34b375b9169e20b1cd82ae00c0f8c6ce84246dd40d6e401e12d8f18185214",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/PYTHON/test_sensory_connection.py",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/PYTHON/test_sensory_connection.py",
+      "sha256": "34ebb0324e120640e7baee09fa3f7bb9dcd64d4a1d6330af2253795a047d87e7",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/README.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/README.md",
+      "sha256": "3bc95db8560a69e9ddd6ff95c09dee113571c683105827e9bf6731dc8f67e7d6",
+      "git_mode": "100644",
+      "source_sha256": "61aca995d8e7752cd9f6f9e692eca745a371e94f870c4a82b9110f00a59a0439",
+      "transformation": "Replaced em dash punctuation with ASCII hyphens in Markdown."
+    },
+    {
+      "path": "src/RUST/Cargo.lock",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/Cargo.lock",
+      "sha256": "780bee29e772087dc7c8636ba4f58016240ba1014362ac32a312f86d7b83d664",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/Cargo.toml",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/Cargo.toml",
+      "sha256": "acabd35adb924cf649a3eef40ec661eaf0ee12050328a06c8fe54425632c2725",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/architecture.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/architecture.md",
+      "sha256": "38598b635af5016011bcce01ac02dd22aa9ab4da44ff6ec7d3eb640321aa8fdf",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/cognitive_labeler/Cargo.toml",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/cognitive_labeler/Cargo.toml",
+      "sha256": "bedd3a8fb3131e5ecce0f5c99244a9b551d0fe6ef04b127a6c23a4def2bd95c8",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/cognitive_labeler/architecture.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/cognitive_labeler/architecture.md",
+      "sha256": "c2f533ee7cfd67c3cf4b9b877746b64b89b339a2badefafd7f7db87deaa560cc",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/cognitive_labeler/src/main.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/cognitive_labeler/src/main.rs",
+      "sha256": "cdb29774835f0fba6f9a98c3408b8c26711839eee15a82a07d373c5dcbf5bbf1",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/collapse_logger/Cargo.toml",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/collapse_logger/Cargo.toml",
+      "sha256": "444be29f402a300e3448e7823c4386cca20c9549e465375e2eb58f1ac169aba3",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/collapse_logger/architecture.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/collapse_logger/architecture.md",
+      "sha256": "6d5709d8c3b0e368ae6f36e0c0df665959859c0f47591df4a6d7d7f97b4e0a16",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/collapse_logger/src/main.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/collapse_logger/src/main.rs",
+      "sha256": "09335cf7cf93a1a2db81b908088c85b0038aea68205fdc101ebacbc8e475ad00",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/qualia_core/Cargo.toml",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/qualia_core/Cargo.toml",
+      "sha256": "b223f89707f3562a516bcf2bf8aa59d5e63bf6c36c4bb74d7dd6cbecee0f4b1a",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/qualia_core/architecture.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/qualia_core/architecture.md",
+      "sha256": "4f33085e798cc2a8131f32990af418e0a73d3267fdd9d621aeaa3ada40bc108c",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/qualia_core/src/lib.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/qualia_core/src/lib.rs",
+      "sha256": "1656f526a65df134c8e481ecc64960726cb1ebe1610f67f00af7d89fa2abccd6",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/qualia_core/src/modality.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/qualia_core/src/modality.rs",
+      "sha256": "b8b6839d0f7186319c25a30b00e004472e82d47a1b023c93eacc19d19bae1518",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/qualia_core/src/sensory_tensor.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/qualia_core/src/sensory_tensor.rs",
+      "sha256": "2896ba7b7bc71adfdd49712181805a4d800ae07fb41211af234cb2cadf3f0445",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/qualia_core/src/tensor_arena.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/qualia_core/src/tensor_arena.rs",
+      "sha256": "58b142e528309600f3f995876108a3281c5e54d06c2ca28856f2938b3b1b390a",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/sensory_cortex/Cargo.toml",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/sensory_cortex/Cargo.toml",
+      "sha256": "a2fbfee61f806b5b30f5538bd5fa850653c87446e570997edd8d8623a0cde7be",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/sensory_cortex/architecture.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/sensory_cortex/architecture.md",
+      "sha256": "14ccca11c4f234b0eb93cb41f52d951ca2637baea76ee128d2b3846253765e14",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/sensory_cortex/src/main.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/sensory_cortex/src/main.rs",
+      "sha256": "726bedcfe02ecdda5557299713bfbb05f375d3089cf23df9bb69916f933f2c47",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/synthetic_sensory/Cargo.toml",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/synthetic_sensory/Cargo.toml",
+      "sha256": "7099452c04ab2914992d6ad498bc55924fc9821e6641d3ec516a6390f27168ff",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/RUST/synthetic_sensory/src/main.rs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/RUST/synthetic_sensory/src/main.rs",
+      "sha256": "8ce31771f24c120fc8a56ef79ce56747381c9d600b04bbb0fc7114f2b3b65da3",
+      "git_mode": "100644"
+    },
+    {
+      "path": "src/USAGE.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/USAGE.md",
+      "sha256": "b010b5486b6b105296df16537265a857db47ec24487d475246bad87b864eaf48",
+      "git_mode": "100644",
+      "source_sha256": "06b1a81d23bd1e611e962a9714847116af04f44f585022585470fb4e36a75776",
+      "transformation": "Replaced a machine-specific documentation path with the repository-relative location."
+    },
+    {
+      "path": "src/ecosystem.config.cjs",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/ecosystem.config.cjs",
+      "sha256": "2209622b8c8c2a9f67a802346fb8ff6480361c1f4634ce702bf69aa5319dd2a4",
+      "git_mode": "100644",
+      "source_sha256": "d6c948825733e106a6fd9a77b2f1c15a80c0a589f1f7298ff3aa19d1d6448909",
+      "transformation": "Removed a machine-specific comment. Executable code is unchanged."
+    },
+    {
+      "path": "src/master.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/master.sh",
+      "sha256": "d32e36faf7f4248b90fdfbf771f643f3a3505bdc078b829a329d62f062936043",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/pm2_down.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/pm2_down.sh",
+      "sha256": "7a1413fe5c1dc67c8f9e800a3d5f30ed667018a73681a324d46bee9cd6d5952d",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/pm2_up.sh",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/pm2_up.sh",
+      "sha256": "f53cb381d09c6851f6bb5cb55e6d93341e02870bc892acb6c9a84dfd4992885d",
+      "git_mode": "100755"
+    },
+    {
+      "path": "src/theory.md",
+      "source": "WavePsi@b451a016e51820a1f11ceb6fd9e46feb36a7750a:src/theory.md",
+      "sha256": "e0b4cd39fc2b4313672bfffcf9fb271c5f73f090d1237befc8ee0852d5b23ef8",
+      "git_mode": "100644",
+      "source_sha256": "3ca6edbd2707594edd48312ac20421b5036ab974ea91b0f6c43d1ac61e4d5459",
+      "transformation": "Replaced em dash punctuation with ASCII hyphens in Markdown."
+    }
+  ]
+}

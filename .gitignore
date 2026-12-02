@@ -1,0 +1,9 @@
+/artifacts/
+/.venv/
+/.cargo-target/
+**/target/
+**/node_modules/
+**/__pycache__/
+**/logs/
+*.py[cod]
+.DS_Store

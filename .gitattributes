@@ -1,0 +1,4 @@
+# Hash manifests cover the original bytes of imported source and data.
+book-companion/** -text
+historical/browser-demo/** -text
+prototype/src/** -text

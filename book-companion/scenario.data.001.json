@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "name": "ArtGenIntel WavePSI Scenario Initialization",
+    "version": "1.0.0",
+    "generated_from": [
+      "DEMO/rust-sim/src/main.rs",
+      "CONSCIOUSNESS MODEL/conscious-mind--qualia-sensory-12a8ddf3-f6f7-4aa9-a3b4-506c9de96d4c.md",
+      "MODEL.md"
+    ],
+    "description": "Initialization data for abstract query inputs, taxonomy/ontology priors, cluster connectivity, and software readout parameters. These fields are not biological or phenomenal measurements."
+  },
+  "schema": {
+    "modalities": ["V", "A", "O", "S", "E"],
+    "dim": 16,
+    "basis_per_cluster": 3,
+    "undirected_edges": true,
+    "similarity_kernel": "squared_projection_subspace",
+    "gate_function": "sigmoid(alpha*|A_q|-kappa*S)",
+    "evidence_aggregation": "integrate_response_over_time"
+  },
+  "parameters": {
+    "dt": 0.05,
+    "seed": 42,
+    "psi": {
+      "psi0": 1.0,
+      "velocity_m_per_s": 20.0,
+      "damping_rate_per_s": 6.0,
+      "focus_injection_zeta": 0.6
+    },
+    "runtime_state": {
+      "alpha_sat": 0.9,
+      "beta_clear": 0.6,
+      "kappa_gate": 1.2
+    },
+    "recurrent": {
+      "beta_recur": 0.03
+    },
+    "ttl": {
+      "ttl_ms_default": 200.0,
+      "termination": {
+        "ecrit": 2.5,
+        "gamma_min": 0.02,
+        "gamma_ext": 0.25,
+        "delta_t_ext_s": 0.3,
+        "t_min_s": 0.25
+      }
+    },
+    "scoring": {
+      "modal_weights": { "V": 1.0, "A": 1.0, "O": 1.2, "S": 1.0, "E": 0.8 },
+      "lambda_center_penalty": 0.2,
+      "softmax_tau": 5.0,
+      "gate_alpha": { "V": 1.1, "A": 1.0, "O": 1.0, "S": 1.0, "E": 1.0 },
+      "gate_kappa": { "V": 1.2, "A": 1.2, "O": 1.2, "S": 1.2, "E": 1.2 }
+    },
+    "cross_modal_coupling_kappa": {
+      "V": { "A": 0.15, "O": 0.25, "S": 0.50, "E": 0.20 },
+      "A": { "V": 0.20, "O": 0.10, "S": 0.50, "E": 0.30 },
+      "O": { "V": 0.25, "A": 0.10, "S": 0.60, "E": 0.30 },
+      "S": { "V": 0.40, "A": 0.40, "O": 0.40, "E": 0.50 },
+      "E": { "V": 0.20, "A": 0.20, "O": 0.20, "S": 0.60 }
+    }
+  },
+  "clusters": [
+    { "id": "V_Red",            "label": "V_Red",            "modality": "V", "coords": {"x": 140.0,  "y":  60.0},  "loc3": [1.4, 0.6, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "V_PetalShape",     "label": "V_PetalShape",     "modality": "V", "coords": {"x": 140.0,  "y": 130.0},  "loc3": [1.4, 1.3, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "V_GreenStem",      "label": "V_GreenStem",      "modality": "V", "coords": {"x": 140.0,  "y": 200.0},  "loc3": [1.4, 2.0, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "V_BirdShape",      "label": "V_BirdShape",      "modality": "V", "coords": {"x": 140.0,  "y": 270.0},  "loc3": [1.4, 2.7, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "V_GreenFeathers",  "label": "V_GreenFeathers",  "modality": "V", "coords": {"x": 140.0,  "y": 340.0},  "loc3": [1.4, 3.4, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "V_RedBeak",        "label": "V_RedBeak",        "modality": "V", "coords": {"x": 140.0,  "y": 410.0},  "loc3": [1.4, 4.1, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+
+    { "id": "A_ParrotCall",     "label": "A_ParrotCall",     "modality": "A", "coords": {"x": 360.0,  "y":  60.0},  "loc3": [3.6, 0.6, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "A_AmbientGarden",  "label": "A_AmbientGarden",  "modality": "A", "coords": {"x": 360.0,  "y": 130.0},  "loc3": [3.6, 1.3, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+
+    { "id": "O_RoseScent",      "label": "O_RoseScent",      "modality": "O", "coords": {"x": 580.0,  "y":  60.0},  "loc3": [5.8, 0.6, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "O_EarthyGarden",   "label": "O_EarthyGarden",   "modality": "O", "coords": {"x": 580.0,  "y": 130.0},  "loc3": [5.8, 1.3, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+
+    { "id": "S_Rose",           "label": "S_Rose",           "modality": "S", "coords": {"x": 800.0,  "y":  60.0},  "loc3": [8.0, 0.6, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "S_Flower",         "label": "S_Flower",         "modality": "S", "coords": {"x": 800.0,  "y": 130.0},  "loc3": [8.0, 1.3, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "S_Parrot",         "label": "S_Parrot",         "modality": "S", "coords": {"x": 800.0,  "y": 200.0},  "loc3": [8.0, 2.0, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "S_Bird",           "label": "S_Bird",           "modality": "S", "coords": {"x": 800.0,  "y": 270.0},  "loc3": [8.0, 2.7, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "S_Tropical",       "label": "S_Tropical",       "modality": "S", "coords": {"x": 800.0,  "y": 340.0},  "loc3": [8.0, 3.4, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "S_Garden",         "label": "S_Garden",         "modality": "S", "coords": {"x": 800.0,  "y": 410.0},  "loc3": [8.0, 4.1, 0.0],  "threshold": 0.35, "amplification_base": 1.0 },
+
+    { "id": "E_Pleasant",       "label": "E_Pleasant",       "modality": "E", "coords": {"x": 1020.0, "y":  60.0},  "loc3": [10.2, 0.6, 0.0], "threshold": 0.35, "amplification_base": 1.0 },
+    { "id": "E_Curious",        "label": "E_Curious",        "modality": "E", "coords": {"x": 1020.0, "y": 130.0},  "loc3": [10.2, 1.3, 0.0], "threshold": 0.35, "amplification_base": 1.0 }
+  ],
+  "edges": [
+    { "a": "V_Red",         "b": "V_PetalShape",   "w": 0.6 },
+    { "a": "V_Red",         "b": "V_GreenStem",    "w": 0.4 },
+    { "a": "V_BirdShape",   "b": "V_GreenFeathers","w": 0.6 },
+    { "a": "V_BirdShape",   "b": "V_RedBeak",      "w": 0.5 },
+
+    { "a": "O_RoseScent",   "b": "V_PetalShape",   "w": 0.5 },
+    { "a": "O_EarthyGarden","b": "V_GreenStem",    "w": 0.4 },
+
+    { "a": "A_ParrotCall",  "b": "V_BirdShape",    "w": 0.6 },
+    { "a": "A_ParrotCall",  "b": "V_GreenFeathers","w": 0.4 },
+
+    { "a": "V_Red",         "b": "S_Rose",         "w": 0.6 },
+    { "a": "V_PetalShape",  "b": "S_Rose",         "w": 0.6 },
+    { "a": "V_GreenStem",   "b": "S_Rose",         "w": 0.6 },
+    { "a": "V_Red",         "b": "S_Flower",       "w": 0.5 },
+    { "a": "V_PetalShape",  "b": "S_Flower",       "w": 0.5 },
+    { "a": "V_GreenStem",   "b": "S_Flower",       "w": 0.5 },
+    { "a": "V_Red",         "b": "S_Garden",       "w": 0.3 },
+    { "a": "V_PetalShape",  "b": "S_Garden",       "w": 0.3 },
+    { "a": "V_GreenStem",   "b": "S_Garden",       "w": 0.3 },
+
+    { "a": "V_BirdShape",   "b": "S_Parrot",       "w": 0.6 },
+    { "a": "V_GreenFeathers","b": "S_Parrot",      "w": 0.6 },
+    { "a": "V_RedBeak",     "b": "S_Parrot",       "w": 0.6 },
+    { "a": "V_BirdShape",   "b": "S_Bird",         "w": 0.5 },
+    { "a": "V_GreenFeathers","b": "S_Bird",        "w": 0.5 },
+    { "a": "V_RedBeak",     "b": "S_Bird",         "w": 0.5 },
+    { "a": "V_BirdShape",   "b": "S_Tropical",     "w": 0.3 },
+    { "a": "V_GreenFeathers","b": "S_Tropical",    "w": 0.3 },
+    { "a": "V_RedBeak",     "b": "S_Tropical",     "w": 0.3 },
+
+    { "a": "A_ParrotCall",  "b": "S_Parrot",       "w": 0.6 },
+    { "a": "O_RoseScent",   "b": "S_Rose",         "w": 0.6 },
+
+    { "a": "S_Rose",        "b": "E_Pleasant",     "w": 0.5 },
+    { "a": "S_Flower",      "b": "E_Pleasant",     "w": 0.5 },
+    { "a": "S_Garden",      "b": "E_Pleasant",     "w": 0.5 },
+    { "a": "S_Parrot",      "b": "E_Curious",      "w": 0.5 },
+    { "a": "S_Bird",        "b": "E_Curious",      "w": 0.5 },
+    { "a": "S_Tropical",    "b": "E_Curious",      "w": 0.5 }
+  ],
+  "taxonomy": {
+    "objects": {
+      "rose": {
+        "semantic": ["S_Rose", "S_Flower"],
+        "visual": ["V_Red", "V_PetalShape", "V_GreenStem"],
+        "olfactory": ["O_RoseScent"],
+        "context": ["S_Garden", "A_AmbientGarden", "O_EarthyGarden"],
+        "affect": ["E_Pleasant"]
+      },
+      "parrot": {
+        "semantic": ["S_Parrot", "S_Bird"],
+        "visual": ["V_BirdShape", "V_GreenFeathers", "V_RedBeak"],
+        "auditory": ["A_ParrotCall"],
+        "context": ["S_Tropical"],
+        "affect": ["E_Curious"]
+      }
+    }
+  },
+  "ontology": [
+    { "relation": "is_a",   "child": "S_Rose",     "parent": "S_Flower",  "weight": 0.8 },
+    { "relation": "is_a",   "child": "S_Parrot",   "parent": "S_Bird",    "weight": 0.8 },
+    { "relation": "context", "subject": "S_Rose",   "context": "S_Garden",  "weight": 0.6 },
+    { "relation": "context", "subject": "S_Parrot", "context": "S_Tropical","weight": 0.6 },
+    { "relation": "part_of", "child": "V_PetalShape","parent": "S_Rose",    "weight": 0.6 },
+    { "relation": "part_of", "child": "V_Red",      "parent": "S_Rose",    "weight": 0.5 },
+    { "relation": "part_of", "child": "V_GreenStem", "parent": "S_Rose",   "weight": 0.5 }
+  ],
+  "scenarios": [
+    {
+      "name": "rose",
+      "origin3": [1.4, 0.6, 0.0],
+      "dominant_clusters": [
+        "V_Red", "V_PetalShape", "V_GreenStem",
+        "O_RoseScent",
+        "S_Rose", "S_Flower",
+        "E_Pleasant"
+      ],
+      "subject_priors": {
+        "S_Rose": 1.00,
+        "S_Flower": 0.85,
+        "V_PetalShape": 0.75,
+        "V_Red": 0.65,
+        "V_GreenStem": 0.60,
+        "O_RoseScent": 0.90,
+        "S_Garden": 0.55,
+        "A_AmbientGarden": 0.45,
+        "O_EarthyGarden": 0.35,
+        "E_Pleasant": 0.50
+      },
+      "context_priors": {
+        "environment": "garden",
+        "weights": {
+          "S_Garden": 0.60,
+          "A_AmbientGarden": 0.50,
+          "O_EarthyGarden": 0.40
+        }
+      }
+    },
+    {
+      "name": "parrot",
+      "origin3": [1.4, 0.6, 0.0],
+      "dominant_clusters": [
+        "V_BirdShape", "V_GreenFeathers", "V_RedBeak",
+        "A_ParrotCall",
+        "S_Parrot", "S_Bird",
+        "E_Curious"
+      ],
+      "subject_priors": {
+        "S_Parrot": 1.00,
+        "S_Bird": 0.85,
+        "V_BirdShape": 0.80,
+        "V_GreenFeathers": 0.70,
+        "V_RedBeak": 0.60,
+        "A_ParrotCall": 0.90,
+        "S_Tropical": 0.55,
+        "E_Curious": 0.50
+      },
+      "context_priors": {
+        "environment": "tropical",
+        "weights": {
+          "S_Tropical": 0.60
+        }
+      }
+    }
+  ],
+  "readout_axes": {
+    "amplitude_weights": { "V": 1.0, "A": 0.9, "O": 1.1, "S": 1.0, "E": 0.8 },
+    "density_threshold": 0.12,
+    "breadth_wave_min": 0.1
+  }
+}

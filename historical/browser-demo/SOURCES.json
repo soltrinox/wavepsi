@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "run_demo.sh",
+      "sha256": "f939142576f06e4feded7b3227a904a37745e2891bf24c24aaa648f2894e35b8",
+      "source": "ArtGenIntel/DEMO/run_demo.sh"
+    },
+    {
+      "path": "server/package-lock.json",
+      "sha256": "736ce5b21ba08d6158f0e59dccd85e653d6c17e2d77866c23521c38e9bc29650",
+      "source": "ArtGenIntel/DEMO/server/package-lock.json"
+    },
+    {
+      "path": "server/package.json",
+      "sha256": "d3384de448d33ac8cdae83b8087fd1e5b57c0fee6a6bb929dd32d58df8821516",
+      "source": "ArtGenIntel/DEMO/server/package.json"
+    },
+    {
+      "path": "server/server.js",
+      "sha256": "d57faecbba9f0e25934c0ae7eb1c3a4bec11c7c011c746542ce56a1be20cc6e9",
+      "source": "ArtGenIntel/DEMO/server/server.js"
+    },
+    {
+      "path": "visualizer/app.js",
+      "sha256": "2982df566b17f1e361cddbd4b8f01d573b13ca49f055967110a282d5ae4fe168",
+      "source": "ArtGenIntel/DEMO/visualizer/app.js"
+    },
+    {
+      "path": "visualizer/app.v2.js",
+      "sha256": "d323f15f27931b2760bececb4adfcdc6708fbaa623785d3605a4f5d511973071",
+      "source": "ArtGenIntel/DEMO/visualizer/app.v2.js"
+    },
+    {
+      "path": "visualizer/index.html",
+      "sha256": "d103ebe2f3dcdfaf2952a981db008e792a4ab65a74046eb0e5181e035e9a414c",
+      "source": "ArtGenIntel/DEMO/visualizer/index.html"
+    },
+    {
+      "path": "visualizer/index.v2.html",
+      "sha256": "36e3cb6e10fed031d83dc398e54c77e7424fe77c9cf2fa25635e1503c43cd692",
+      "source": "ArtGenIntel/DEMO/visualizer/index.v2.html"
+    },
+    {
+      "path": "visualizer/style.css",
+      "sha256": "321f5851e2332621e4a362bbe1194e4592bccd2f6f8002aac888ecafa432d912",
+      "source": "ArtGenIntel/DEMO/visualizer/style.css"
+    }
+  ]
+}

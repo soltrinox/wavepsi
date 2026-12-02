@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WavePSI Readout + Merge Vectors (v2)</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.2/lib/p5.min.js"></script>
+</head>
+<body>
+  <div class="controls">
+    <label>Scenario:
+      <select id="scenarioSelect">
+        <option value="rose">Rose</option>
+        <option value="parrot">Parrot</option>
+      </select>
+    </label>
+    <button id="playPauseBtn">Pause</button>
+    <span id="statusText">Loading…</span>
+  </div>
+
+  <div id="viz">
+    <div id="metrics"></div>
+    <div id="side"></div>
+  </div>
+
+  <div class="legend">
+    <div><span class="swatch visual"></span> Visual</div>
+    <div><span class="swatch auditory"></span> Auditory</div>
+    <div><span class="swatch olfactory"></span> Olfactory</div>
+    <div><span class="swatch semantic"></span> Semantic</div>
+    <div><span class="swatch emotional"></span> Emotional</div>
+  </div>
+
+  <div id="sim"></div>
+
+  <script src="./app.v2.js"></script>
+</body>
+</html>
+
