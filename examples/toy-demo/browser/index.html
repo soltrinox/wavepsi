@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WavePSI Query and Readout Visualizer</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="/vendor/d3.min.js"></script>
+  <script src="/vendor/p5.min.js"></script>
+</head>
+<body>
+  <div class="controls">
+    <button id="replayBtn" type="button" disabled>Replay</button>
+    <label>Scenario:
+      <select id="scenarioSelect">
+        <option value="rose">Rose</option>
+        <option value="parrot">Parrot</option>
+      </select>
+    </label>
+    <button id="playPauseBtn" type="button" disabled>Play</button>
+    <label>Speed:
+      <input type="range" id="speedSlider" min="0.2" max="5.0" step="0.1" value="0.5">
+      <span id="speedValue">0.5s</span>
+    </label>
+    <span id="statusText" role="status">Loading trace…</span>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-button active" data-tab="original">Waveform + Merge Vectors</button>
+    <button class="tab-button" data-tab="v2">Bubble Map</button>
+    <button class="tab-button" data-tab="heatmap">Heatmap + Scatter</button>
+    <button class="tab-button" data-tab="overwatch">Event Log</button>
+    <button class="tab-button" data-tab="info">INFO</button>
+  </div>
+
+  <div id="main-content">
+    <div id="tab-content">
+      <!-- Original Tab -->
+      <div id="original-tab" class="tab-content active">
+        <div id="viz">
+          <div id="metrics"></div>
+          <div id="side"></div>
+        </div>
+      </div>
+
+      <!-- V2 Tab -->
+      <div id="v2-tab" class="tab-content">
+        <div id="viz-v2">
+          <div id="metrics-v2"></div>
+          <div id="side-v2"></div>
+        </div>
+      </div>
+
+      <!-- Overwatch Log Tab -->
+      <div id="overwatch-tab" class="tab-content">
+        <div id="viz-ow">
+          <div id="log-ow"></div>
+        </div>
+      </div>
+
+      <!-- Heatmap Tab -->
+      <div id="heatmap-tab" class="tab-content">
+        <div id="viz-heatmap">
+          <div id="metrics-heatmap"></div>
+          <div id="heatmap-container"></div>
+        </div>
+      </div>
+
+      <!-- INFO Tab -->
+      <div id="info-tab" class="tab-content">
+        <div id="info-content">
+          <div class="info-section">
+            <h2>WavePSI Query and Readout Visualizer</h2>
+            <p>This visualizer plays software traces from the WavePSI query-drive simulator. Query drive, cluster response, and any available readout describe the simulated run.</p>
+          </div>
+
+          <div class="info-section">
+            <h3>1. Waveform + Merge Vectors (Original)</h3>
+            <p><strong>Purpose:</strong> Shows temporal evolution of modality amplitudes as waveforms with merge vector overlays.</p>
+            <ul>
+              <li><strong>Waveforms:</strong> Each modality (V=Visual, A=Auditory, O=Olfactory, S=Semantic, E=Emotional) displays as a colored waveform</li>
+              <li><strong>Merge Vectors:</strong> Overlaid arrows summarize simultaneous modeled modality responses</li>
+              <li><strong>Amplitude:</strong> Height represents activation strength of each modality</li>
+              <li><strong>Time:</strong> Horizontal axis shows temporal progression</li>
+            </ul>
+          </div>
+
+          <div class="info-section">
+            <h3>2. Bubble Map</h3>
+            <p><strong>Purpose:</strong> Spatial representation of cluster activations and their relationships.</p>
+            <ul>
+              <li><strong>Bubbles:</strong> Each circle represents a software cluster with size indicating response strength</li>
+              <li><strong>Position:</strong> The simulator supplies a fixed display layout for clusters</li>
+              <li><strong>Color:</strong> Modality type (Visual=Blue, Auditory=Orange, Olfactory=Green, Semantic=Purple, Emotional=Red)</li>
+              <li><strong>Radius:</strong> Size indicates response amplitude and accumulated activation</li>
+            </ul>
+          </div>
+
+          <div class="info-section">
+            <h3>3. Heatmap + Scatter</h3>
+            <p><strong>Purpose:</strong> Combined view showing intensity patterns across modalities and time with individual cluster points.</p>
+            <ul>
+              <li><strong>Heatmap:</strong> Color intensity shows activation levels across modalities (rows) and time (columns)</li>
+              <li><strong>Scatter Points:</strong> Individual cluster activations overlaid on the heatmap</li>
+              <li><strong>Color Scale:</strong> Dark blue (low) to bright red (high activation)</li>
+              <li><strong>Pattern Recognition:</strong> Helps identify temporal patterns and modality interactions</li>
+            </ul>
+          </div>
+
+          <div class="info-section">
+            <h3>4. Event Log</h3>
+            <p><strong>Purpose:</strong> Detailed log of software events and state transitions.</p>
+            <ul>
+              <li><strong>Events:</strong> The trace records flagged clusters, valuations, activations, TTL extensions, and any reported merge</li>
+              <li><strong>Timestamps:</strong> Model time recorded for each event</li>
+              <li><strong>Values:</strong> Quantitative measures of activation and evidence</li>
+              <li><strong>Info:</strong> Additional context about cluster states and transitions</li>
+            </ul>
+          </div>
+
+          <div class="info-section">
+            <h3>Key Metrics Explained</h3>
+            <ul>
+              <li><strong>Evidence:</strong> Cumulative model-response score in the current run</li>
+              <li><strong>Evidence Rate:</strong> Rate of change in evidence accumulation</li>
+              <li><strong>Readout Amplitude:</strong> Aggregate weight of the terminal software readout</li>
+              <li><strong>Active Clusters:</strong> Number of software clusters marked active in the displayed frame</li>
+              <li><strong>TTL Duration:</strong> Time-to-live for the current wave</li>
+            </ul>
+          </div>
+
+          <div class="info-section">
+            <h3>Modality Types</h3>
+            <ul>
+              <li><span class="swatch visual"></span> <strong>Visual (V):</strong> Visual perception and recognition</li>
+              <li><span class="swatch auditory"></span> <strong>Auditory (A):</strong> Sound and audio processing</li>
+              <li><span class="swatch olfactory"></span> <strong>Olfactory (O):</strong> Smell and scent processing</li>
+              <li><span class="swatch semantic"></span> <strong>Semantic (S):</strong> Meaning and conceptual processing</li>
+              <li><span class="swatch emotional"></span> <strong>Emotional (E):</strong> Emotional and affective processing</li>
+            </ul>
+          </div>
+
+          <div class="info-section">
+            <h3>How to Interpret</h3>
+            <p>The waveforms and overlays summarize the display's modality signals. A merge in the event log is a separate event emitted by the simulator. The threaded Rose and Parrot runs leave terminal vectors and winners unavailable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Side Panel -->
+    <div id="side-panel">
+      <div class="panel-section">
+        <h3>Current Scenario</h3>
+        <div id="current-scenario">Loading...</div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Activation Thresholds & Duration</h3>
+        <div id="thresholds-duration">
+          <div class="threshold-item">
+            <span class="label">Pinned evidence cutoff</span>
+            <span id="evidence-threshold" class="value">--</span>
+          </div>
+          <div class="threshold-item">
+            <span class="label">Activation event cutoff</span>
+            <span id="cluster-threshold" class="value">--</span>
+          </div>
+          <div class="threshold-item">
+            <span class="label">TTL Duration:</span>
+            <span id="ttl-duration" class="value">--</span>
+          </div>
+          <div class="threshold-item">
+            <span class="label">Model time</span>
+            <span id="current-time" class="value">--</span>
+          </div>
+          <div class="threshold-item">
+            <span class="label">Stage</span>
+            <span id="current-stage" class="value">--</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Wave Values</h3>
+        <div id="wave-values">
+          <div class="wave-item">
+            <span class="label">Evidence:</span>
+            <span id="wave-evidence" class="value">--</span>
+          </div>
+          <div class="wave-item">
+            <span class="label">Evidence Rate:</span>
+            <span id="wave-evidence-rate" class="value">--</span>
+          </div>
+          <div class="wave-item">
+            <span class="label">Readout Amplitude:</span>
+            <span id="readout-amplitude" class="value">--</span>
+          </div>
+          <div class="wave-item">
+            <span class="label">Active Clusters:</span>
+            <span id="active-clusters" class="value">--</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Cluster Activations</h3>
+        <div id="memory-activations">
+          <div class="activation-log" id="activation-log">
+            <div class="log-header">
+              <span>Time</span>
+              <span>Event</span>
+              <span>Detail</span>
+              <span>Value</span>
+            </div>
+            <div class="log-content" id="log-content">
+              <div class="log-empty">No activations yet</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div><span class="swatch visual"></span> Visual</div>
+    <div><span class="swatch auditory"></span> Auditory</div>
+    <div><span class="swatch olfactory"></span> Olfactory</div>
+    <div><span class="swatch semantic"></span> Semantic</div>
+    <div><span class="swatch emotional"></span> Emotional</div>
+  </div>
+
+  <div id="sim"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+<!-- Data-driven animation using D3 bubble map ideas per D3 Graph Gallery.
+     Reference: d3-graph-gallery bubble map template.
+     See: https://github.com/holtzy/D3-graph-gallery and https://d3-graph-gallery.com/graph/bubblemap_template.html -->
+</html>

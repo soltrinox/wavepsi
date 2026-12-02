@@ -1,0 +1,19 @@
+{
+  "name": "wavepsi-browser-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/trace.test.js",
+    "test:browser": "node --test tests/browser.test.js"
+  },
+  "dependencies": {
+    "d3": "7.9.0",
+    "p5": "1.9.2"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

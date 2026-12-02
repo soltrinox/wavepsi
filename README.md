@@ -4,7 +4,9 @@ This repository contains the graph-query simulator and run data cited in Chapter
 
 | Directory | Contents |
 | --- | --- |
+| [Toy demos](examples/toy-demo/README.md) | Run the Rose and Parrot browser visualization or the Python 3D viewer with bundled data or a fresh simulation. |
 | [Book companion](book-companion/README.md) | Corrected September 27 simulator, recovered September 26 simulator, five recorded traces, and Figure 22.2 analysis. |
+| [Book examples](examples/book/README.md) | Run the overlap-tensor calculation and field-to-sink convergence example from the December 2 manuscript. |
 | [Field prototype](prototype/src/README.md) | Synthetic sensory generator, field simulator, labeler, logger, and Python viewers from GitLab commit `b451a016e51820a1f11ceb6fd9e46feb36a7750a`. |
 | [Historical browser demo](historical/browser-demo/README.md) | Original browser, server, and launch source. |
 
@@ -18,7 +20,7 @@ python3 -m venv .venv
 make verify PYTHON=.venv/bin/python
 ```
 
-`make verify-sources` checks imported file hashes. Each run creates a timestamped subdirectory under `artifacts/verification/`. Set `VERIFY_OUTPUT` to choose its location. `make verify-book` uses only Python's standard library and Rust. `make verify-prototype` runs the five-crate workspace tests and the four-process synthetic smoke test. The visualizers have separate dependencies in the imported `prototype/src/PYTHON/requirements.txt`.
+`make verify-sources` checks imported file hashes. Simulator and prototype verification creates a timestamped subdirectory under `artifacts/verification/`. Set `VERIFY_OUTPUT` to choose its location. `make verify-book` uses only Python's standard library and Rust. `make verify-book-examples` runs the two manuscript examples and their assertions. `make verify-prototype` runs the five-crate workspace tests and the four-process synthetic smoke test. The [toy demo guide](examples/toy-demo/README.md) covers visualization setup and checks.
 
 ```sh
 make verify-companion

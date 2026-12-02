@@ -1,0 +1,10 @@
+numpy==2.1.2
+pyzmq==27.1.0
+msgpack==1.1.2
+vispy==0.16.1
+pyglet==2.1.12
+glfw==2.10.0
+freetype-py==2.5.1
+hsluv==5.0.4
+kiwisolver==1.4.9
+packaging==25.0
